@@ -1,10 +1,11 @@
-<img src="header.svg" width="100%" alt="Anila Nawaz" />
+
+<img src="https://raw.githubusercontent.com/AnilaAnilaN/AnilaAnilaN/main/header.svg" width="100%" alt="Anila Nawaz" />
 
 <br/>
 
 I build across the full stack. Web apps, desktop apps, Chrome extensions, and Android apps when something I need doesn't exist yet. My stack covers React, Next.js, Spring Boot, Node.js, and Python. I pick based on what the job calls for.
 
-**Founder @ [iloveurdu.com](https://iloveurdu.com)** A free Urdu editor for writers, designers, and educators across Pakistan. Nastaleeq fonts, voice typing, canvas design, AI writing assistant. No InPage required.
+**Founder @ [iloveurdu.com](https://iloveurdu.com)**  A free Urdu editor for writers, designers, and educators across Pakistan. Nastaleeq fonts, voice typing, canvas design, AI writing assistant. No InPage required.
 
 <br/>
 
@@ -34,4 +35,4 @@ I build across the full stack. Web apps, desktop apps, Chrome extensions, and An
 
 <br/>
 
-<img src="footer.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/AnilaAnilaN/AnilaAnilaN/main/footer.svg" width="100%" alt="" />
