@@ -56,11 +56,4 @@
   </circle>
   <text x="624" y="86" font-family="'Courier New', monospace" font-size="11" fill="#6db33f" letter-spacing="1">FOUNDER @ ILOVEURDU.COM</text>
 
-  <!-- tag 2 -->
-  <rect x="628" y="104" width="216" height="26" rx="3" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-  <text x="644" y="121" font-family="'Courier New', monospace" font-size="11" fill="#3d4654" letter-spacing="1">WEB · DESKTOP · MOBILE</text>
-
-  <!-- tag 3 -->
-  <rect x="668" y="140" width="176" height="26" rx="3" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-  <text x="684" y="157" font-family="'Courier New', monospace" font-size="11" fill="#3d4654" letter-spacing="1">OPEN TO WORK</text>
 </svg>
