@@ -1,29 +1,18 @@
 <img src="https://raw.githubusercontent.com/AnilaAnilaN/AnilaAnilaN/main/header.svg" width="100%" alt="Anila Nawaz" />
-
 <br/>
-
 I build across the full stack. Web apps, desktop apps, Chrome extensions, and Android apps when something I need doesn't exist yet. My stack covers React, Next.js, Spring Boot, Node.js, and Python. I pick based on what the job calls for.
-
-**Founder @ [iloveurdu.com](https://iloveurdu.com)** A free Urdu editor for writers, designers, and educators across Pakistan. Nastaleeq fonts, voice typing, canvas design, AI writing assistant. No InPage required.
-
+Founder @ iloveurdu.com — A free Urdu editor for writers, designers, and educators across Pakistan. Nastaleeq fonts, voice typing, canvas design, AI writing assistant. No InPage required.
 <br/>
-
-**Stack**
-
-`React` `Next.js` `TypeScript` `Spring Boot` `Node.js` `Python` `MongoDB` `Oracle DB` `MySQL` `Docker` `AWS`
-
+Stack
+React Next.js TypeScript Spring Boot Node.js Python MongoDB Oracle DB MySQL Docker AWS
 <br/>
-
-**Links**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-anilanawazdev.web.app-0a0a0f?style=flat-square&logo=firefox&logoColor=6db33f)](https://anilanawazdev.web.app)
-&nbsp;
-[![iloveurdu.com](https://img.shields.io/badge/iloveurdu.com-0a0a0f?style=flat-square&logo=google-chrome&logoColor=6db33f)](https://iloveurdu.com)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0f?style=flat-square&logo=linkedin&logoColor=6db33f)](https://linkedin.com/in/anila-nawaz-dev)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-0a0a0f?style=flat-square&logo=gmail&logoColor=6db33f)](mailto:anilanawaz531@gmail.com)
-
+Links
+https://anilanawazdev.web.app
+ 
+https://iloveurdu.com
+ 
+https://linkedin.com/in/anila-nawaz-dev
+ 
+mailto:anilanawaz531@gmail.com
 <br/>
-
 <img src="https://raw.githubusercontent.com/AnilaAnilaN/AnilaAnilaN/main/footer.svg" width="100%" alt="" />
